@@ -1,0 +1,52 @@
+/* src/components/infographicSection/styles.module.scss */
+.section {
+  padding: 80px;
+  background: #ffffff;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.textCol {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  font-size: 28px;
+  color: #020638;
+}
+
+.lead {
+  color: #4b5563;
+}
+
+.note {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.imageCol {
+  display: flex;
+  justify-content: center;
+}
+
+.infographicFrame {
+  width: 100%;
+  max-width: 560px;
+  border-radius: 24px;
+  padding: 16px;
+  background: #f3f4f8;
+}
+
+.infographicFrame img {
+  width: 100%;
+  display: block;
+}

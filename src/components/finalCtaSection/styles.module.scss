@@ -1,0 +1,55 @@
+/* src/components/finalCtaSection/styles.module.scss */
+.section {
+  padding: 96px 80px;
+  background: linear-gradient(135deg, #020638, #2563eb);
+  color: #ffffff;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.title {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.lead {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.actions {
+  margin: 28px 0 12px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.primaryCta,
+.secondaryCta {
+  padding: 12px 24px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.primaryCta {
+  background: #ffffff;
+  color: #1d4ed8;
+}
+
+.secondaryCta {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.7);
+  color: #e5e7eb;
+}
+
+.note {
+  font-size: 12px;
+  opacity: 0.8;
+}
